@@ -1,0 +1,18 @@
+{% extends 'index.html' %}
+
+{% block title %}
+Questão número -1
+{% endblock %}
+
+{% block content %}
+    <!-- 5 - Se a nota for maior ou igual a 7, mostre "Aprovado", caso contrário, "Reprovado". -->
+    {% if nota >= 7 %}
+    <p>Aprovado</p>
+
+     {% else %}
+
+    <p>Reprovado</p>
+
+{% endif %}
+
+    {% endblock %}

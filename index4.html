@@ -1,0 +1,15 @@
+{% extends 'index.html' %}
+
+{% block title %}
+Questão número -4
+{% endblock %}
+
+{% block content %}
+    <!-- 4 - Liste nomes de alunos. -->
+   
+    {% for nome in LsNome %}
+
+    <p>Nome: {{nome }}</p>
+   
+    {% endfor %}
+{% endblock %}

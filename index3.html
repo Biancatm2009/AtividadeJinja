@@ -1,0 +1,18 @@
+{% extends 'index.html' %}
+
+{% block title %}
+Questão número -3
+{% endblock %}
+
+{% block content %}
+ 
+<!-- 3 - Dado usuario = {"nome": "Ana", "email": "ana@email.com"}, exiba os dados. -->
+ {% for info in dados %}
+
+ <p>O email de {{dados.nome }} é {{dados.email}}</p>
+
+ {% endfor %}
+
+{% endblock %}
+
+   
